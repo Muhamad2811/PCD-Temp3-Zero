@@ -1659,6 +1659,10 @@ footer small {
   .landing__information {
     text-align: center;
   }
+  /* articles */
+  .articles__items {
+    grid-template-columns: 1fr;
+  }
   /* testimonials */
   .testimonials__items {
     grid-template-columns: 1fr;
